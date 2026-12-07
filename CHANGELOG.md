@@ -8,6 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- The organisation profile is about a third of its length. It opens with pictures of the reader, the code themes, the scenes and the games, describes every tool and links to the site for the features, the roadmap and the release notes.
 - The organisation profile lists ten code themes: the eight contrast themes plus Warm Dark and Warm Light, the gentler pair with a 4.5:1 floor.
 - The organisation profile shows Scenes 1.1.0 and Games 1.1.0 in the roadmap, describes the 65 scenes drawn as pixel art in any of the ten themes and adds the gentle warm reading view to the reading profile presets.
 - The growth table on the organisation profile carries the releases from 3 to 8 November 2026: version 1.0.0 of the code themes and Profile, 1.1.0 of Scenes and Games and 0.2.0 of the reader.

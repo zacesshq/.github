@@ -4,13 +4,16 @@ Zacess is private by default. This file says what the apps store, what the websi
 
 ## The apps
 
-Lecture slides, notes and recordings can say a lot about a person, including their access needs, so Zacess keeps them on the device.
+Documents, notes and recordings can say a lot about a person, including their access needs. Zacess keeps them on the device.
 
-- **Nothing is uploaded.** Opening a file, recognising its text, transcribing a lecture, applying a reading profile and exporting all run on the device. The browser version at [app.zacess.com](https://app.zacess.com) works the same way: the file stays in the browser.
-- **No account.** Zacess works fully without one. An optional account for syncing a library across devices comes with sync in v3. It is never needed to read, listen or study.
+- **Nothing is uploaded.** Opening a file, recognising its text, recording, reading slides through the camera, applying a reading profile and exporting all run on the device. The browser version at [app.zacess.com](https://app.zacess.com) works the same way: the file stays in the browser.
+- **The camera and the microphone wait to be asked.** Each one turns on only when its button is pressed and the browser has asked for permission. It turns off when the person stops.
+- **Online voices are off.** Read aloud uses the voices on the device. When someone turns on online voices, the company behind the voice receives the text it reads.
+- **An address never says what is being read.** Each page of the app has its own address. When a page loads, our host sees that address, as any web host does. For a saved document it holds a random identifier, never its name or its words.
+- **No account.** Zacess works fully without one. An optional account for syncing a library across devices comes with sync in v3. It is never needed to read, listen or record.
 - **Works offline.** Everything that runs on the device keeps working with no connection.
 - **Nothing fetched behind your back.** A clipped web page is read as it was sent. Linked pages, images and scripts are never downloaded.
-- **Transcription stays local.** The transcription engine refuses any recogniser that would send audio off the device, so a cloud service cannot be plugged in by mistake.
+- **Transcription stays local.** The transcription engine refuses any recogniser that would send audio off the device. A cloud service cannot be plugged in by mistake.
 - **Full export.** The whole library can be exported in open formats at any time.
 
 Encryption of the library on the device, encrypted backups and a written schedule for how long each kind of data is kept are planned and not built yet.
@@ -23,7 +26,7 @@ This section covers zacess.com.
 - **No tracking and no advertising.** There are no advertising or tracking scripts and no third-party embeds.
 - **Counting visits.** Cloudflare Web Analytics counts visits. It uses no cookies, stores nothing on the device and does not build a profile of anyone or follow them across sites. It records page views, the referring page, the browser and the country, in aggregate. Cloudflare does not store IP addresses for these analytics.
 - **One local setting.** Choosing Light or Dark mode saves that choice in the browser's local storage so the next page opens the same way. It never leaves the browser. Choosing System removes it.
-- **Self-hosted fonts.** The Atkinson Hyperlegible typeface is served from the site, so no font service sees the visit.
+- **Self-hosted fonts.** The Atkinson Hyperlegible typeface is served from the site. No font service sees the visit.
 - **Hosting.** The site is hosted on Cloudflare. Like any web host, Cloudflare may process request logs, such as IP addresses, to deliver the site and keep it secure.
 - **Links out.** Links to GitHub and to the extension stores lead to those sites, whose own privacy policies apply there.
 
@@ -36,7 +39,7 @@ Some jobs, such as cloud voices, heavy processing of very messy scans and storag
 3. **Shown first.** Before a cloud task starts, Zacess shows which tasks run on the device, which need a server and exactly what data would leave the device.
 4. **Exportable.** Anything held on a server can be exported in open formats, the same as the local library.
 5. **Deletable.** The reader can delete anything held on a server, the account included.
-6. **Part of the paid tier.** Cloud features cost money to run, so they belong to the optional paid tier. The free core never depends on them.
+6. **Part of the paid tier.** Cloud features cost money to run. They belong to the optional paid tier. The free core never depends on them.
 
 Sync between devices is planned with end-to-end encryption as the goal. The optional AI helpers planned for v4 follow the same rules: off by default, always labelled and run on the device first.
 
@@ -44,4 +47,4 @@ Sync between devices is planned with end-to-end encryption as the goal. The opti
 
 Email [contact@zacess.com](mailto:contact@zacess.com) with any question about privacy or data. A security problem is reported privately by following [SECURITY.md](SECURITY.md), never in a public issue or discussion.
 
-Last updated on 3 November 2026.
+Last updated on 23 December 2026.

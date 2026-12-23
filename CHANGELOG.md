@@ -8,6 +8,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- The organisation profile speaks to everyone who reads, at work, at home or in class. It shows the new look of the app and says what the browser version does today. The repositories table adds Zacess Contrast and the checks.
+- `PRIVACY.md` covers the camera, the microphone, online voices and what a page address holds, in step with the privacy page on the site.
 - The organisation profile is about a third of its length. It opens with pictures of the reader, the code themes, the scenes and the games, describes every tool and links to the site for the features, the roadmap and the release notes.
 - The organisation profile lists ten code themes: the eight contrast themes plus Warm Dark and Warm Light, the gentler pair with a 4.5:1 floor.
 - The organisation profile shows Scenes 1.1.0 and Games 1.1.0 in the roadmap, describes the 65 scenes drawn as pixel art in any of the ten themes and adds the gentle warm reading view to the reading profile presets.
